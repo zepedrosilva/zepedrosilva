@@ -56,6 +56,7 @@ I write regularly on software craft, systems architecture, and engineering leade
 
 <!-- BLOG_POSTS_PLACEHOLDER - Do not remove this comment -->
 
+* [The tests were green. They just weren’t watching](https://blog.zepedro.com/0dda7c653946)
 * [The wrong map: why the best question is a guess you expect to be corrected](https://blog.zepedro.com/fa95efd37f49)
 * [Hard or wrong: how to tell the difference when you’re already committed](https://blog.zepedro.com/27b3ad92ac17)
 * [The political capital ledger: why some engineers go broke and never know it](https://blog.zepedro.com/364aaead90d4)
@@ -65,7 +66,6 @@ I write regularly on software craft, systems architecture, and engineering leade
 * [The cartographer who stopped traveling: how familiarity hides the friction in platforms you built](https://blog.zepedro.com/d008d1863c30)
 * [The test drive question: why curious questions transform technical reviews](https://blog.zepedro.com/b70fbe2563a7)
 * [The garden that grows back wild: why resilience decays the moment you stop practicing it](https://blog.zepedro.com/4b587fd65f38)
-* [The borrowed sense: why you can’t borrow AI’s engineering instinct](https://blog.zepedro.com/aae15f6724f8)
 
 
 ## Ways to connect 🤝
