@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 
+import json
 import os
 import re
+import urllib.request
 from datetime import datetime
 import feedparser
 
@@ -69,6 +71,36 @@ def generate_curated_markdown(curated_data, base_url="https://blog.zepedro.com")
         md += "\n"
     return md.rstrip()
 
+CATALOG_URL = "https://raw.githubusercontent.com/zepedrosilva/plugins/main/.claude-plugin/marketplace.json"
+HUB_URL = "https://zepedro.com/plugins/"
+
+def load_catalog(url=CATALOG_URL):
+    """the plugins catalog, or None when it cannot be fetched (the section is then left as it is)"""
+    try:
+        with urllib.request.urlopen(url, timeout=20) as r:
+            return json.load(r)
+    except Exception as e:
+        print(f"Warning: could not fetch the plugins catalog: {e}")
+        return None
+
+def generate_tools_markdown(catalog):
+    """one bullet per plugin in the catalog"""
+    lines = []
+    for p in catalog.get('plugins', []):
+        name = p.get('displayName') or p['name']
+        lines.append(f"* [{name}]({p.get('homepage') or HUB_URL}) — *{p.get('description', '')}*")
+    lines.append(f"\nAll plugins and how to install them: [zepedro.com/plugins]({HUB_URL})")
+    return "\n".join(lines)
+
+def update_tools(content, catalog):
+    """replace the section between the TOOLS placeholders; unchanged when the catalog or a placeholder is missing"""
+    start = "<!-- TOOLS_PLACEHOLDER - Do not remove this comment -->"
+    end = "<!-- /TOOLS_PLACEHOLDER -->"
+    if not catalog or start not in content or end not in content:
+        return content
+    return re.sub(re.escape(start) + r'.*?' + re.escape(end),
+                  lambda m: f"{start}\n\n{generate_tools_markdown(catalog)}\n\n{end}", content, flags=re.DOTALL)
+
 def update_readme(posts):
     """update README.md with curated tracks and latest blog posts"""
     with open('README.md', 'r', encoding='utf-8') as file:
@@ -89,6 +121,8 @@ def update_readme(posts):
                 new_content,
                 flags=re.DOTALL
             )
+
+    new_content = update_tools(new_content, load_catalog())
 
     # generate markdown list for latest posts
     blog_section = ""

@@ -5,6 +5,7 @@
 
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge)](https://zepedro.com)
 [![Publication](https://img.shields.io/badge/Publication-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://blog.zepedro.com)
+[![Claude Code plugins](https://img.shields.io/badge/Claude_Code_plugins-2563EB?style=for-the-badge)](https://zepedro.com/plugins/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zepedro)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zepedrosilva)
 
@@ -52,6 +53,20 @@ I write regularly on software craft, systems architecture, and engineering leade
 
 ---
 
+### Things I build 🧰
+
+Plugins for Claude Code, each in its own repository.
+
+<!-- TOOLS_PLACEHOLDER - Do not remove this comment -->
+
+* [Brand Studio](https://zepedro.com/plugins/brand-studio/) — *Drafts a brand identity for your app as checked SVG, for developers without a design background: concept, mark, wordmark, palette, exports and a brand sheet. Also reviews existing SVG logos against numbered, sourced rules.*
+
+All plugins and how to install them: [zepedro.com/plugins](https://zepedro.com/plugins/)
+
+<!-- /TOOLS_PLACEHOLDER -->
+
+---
+
 ## Latest writing 📝
 
 <!-- BLOG_POSTS_PLACEHOLDER - Do not remove this comment -->
@@ -74,5 +89,6 @@ Always happy to chat about distributed architecture, socio-technical design, or 
 
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge)](https://zepedro.com)
 [![Publication](https://img.shields.io/badge/Publication-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://blog.zepedro.com)
+[![Claude Code plugins](https://img.shields.io/badge/Claude_Code_plugins-2563EB?style=for-the-badge)](https://zepedro.com/plugins/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zepedro)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zepedrosilva)
