@@ -55,7 +55,7 @@ I write regularly on software craft, systems architecture, and engineering leade
 
 ### Things I build 🧰
 
-Plugins for Claude Code, each in its own repository.
+**Claude Code plugins**
 
 <!-- TOOLS_PLACEHOLDER - Do not remove this comment -->
 
