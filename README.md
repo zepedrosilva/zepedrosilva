@@ -60,6 +60,8 @@ Plugins for Claude Code, each in its own repository.
 <!-- TOOLS_PLACEHOLDER - Do not remove this comment -->
 
 * [Brand Studio](https://zepedro.com/plugins/brand-studio/) — *Drafts a brand identity for your app as checked SVG, for developers without a design background: concept, mark, wordmark, palette, exports and a brand sheet. Also reviews existing SVG logos against numbered, sourced rules.*
+* [Viz Advisor](https://zepedro.com/plugins/viz-advisor/) — *Decides which visual to use in a presentation or an application before anyone draws it: a chart, a diagram, a table, a KPI tile or a plain sentence, with the reason, what to avoid and encoding hints. Also reviews visuals already chosen.*
+* [Deckhand](https://zepedro.com/plugins/deckhand/) — *Plans, builds and reviews Stream Deck plugins with the official Elgato SDK: what keys, dials, touch strips and the Neo infobar can and cannot do, tested TypeScript patterns, and a 50-rule review.*
 
 All plugins and how to install them: [zepedro.com/plugins](https://zepedro.com/plugins/)
 
